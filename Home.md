@@ -1,1 +1,1 @@
-Welcome to the axios wiki! __BY: MOHAMMED ISRAIL__
+Welcome to the axios wiki!
